@@ -1,0 +1,35 @@
+.body{
+    background-color: black;
+}
+nav{
+    z-index: 999;
+}
+
+h1{
+    letter-spacing: 10px;
+    font-size: 4rem;
+}
+
+header{
+    background:linear-gradient(transparent, black), url(./media/chicago-333599_1920.jpg);
+    background-size: cover;
+    background-position: center;
+}
+ul{
+    list-style-type: none;
+}
+
+.footer-custom{
+    height: 300px;
+    background-color: rgb(88, 93, 94);
+}
+@media screen and (max-wigth: 670px){
+    h1{
+        font-size: 2rem;
+    }
+
+    .lf{
+        justify-content: start !important;
+    }
+    
+} 
